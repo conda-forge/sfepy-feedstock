@@ -32,7 +32,7 @@ requirements:
     - ninja
   host:
     - python
-    - scikit-build >=0.16.7
+    - scikit-build >=0.16.7,<1.0
     - setuptools >=46.4
     - pip
     - cython
