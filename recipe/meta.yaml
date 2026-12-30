@@ -1,4 +1,4 @@
-{% set version = "2026.3" %}
+{% set version = "2026.4" %}
 
 package:
   name: sfepy
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/sfepy/sfepy/archive/release_{{ version }}.zip
-  sha256: e86b209fed5a1be237c35c3032c2ed4841409036c05463cdf1a7f672c109126c
+  sha256: 5aba16a0cd3f2854aab8beb4fc9db93ca8adce03e29996ca68718f48855f169f
 
 build:
   number: 0
